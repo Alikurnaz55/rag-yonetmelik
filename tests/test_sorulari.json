@@ -1,0 +1,202 @@
+{
+  "aciklama": "RAG Yönetmelik Asistanı test seti. Sorular ve beklenen cevaplar, Gaziantep İslam Bilim ve Teknoloji Üniversitesi Önlisans ve Lisans Eğitim-Öğretim ve Sınav Yönetmeliği metninden birebir doğrulanmıştır. 'yonetmelikte_var' kategorisindeki sorularda sistemin doğru bilgiyi bulması, 'yonetmelikte_yok' kategorisindekilerde ise UYDURMAMASI beklenir.",
+  "sorular": [
+    {
+      "soru": "Derslere devam zorunluluğu yüzde kaçtır?",
+      "kategori": "yonetmelikte_var",
+      "beklenen_madde": "MADDE 19",
+      "beklenen_anahtar": ["%70", "yüzde 70", "yetmiş"],
+      "dogru_cevap": "Her yarıyıl için en az %70, tamamen uygulamalı derslerde en az %80"
+    },
+    {
+      "soru": "Yabancı dil muafiyet sınavından kaç puan almak gerekir?",
+      "kategori": "yonetmelikte_var",
+      "beklenen_madde": "MADDE 8",
+      "beklenen_anahtar": ["70"],
+      "dogru_cevap": "70 ve daha yukarı not alanlar muaf sayılır"
+    },
+    {
+      "soru": "Mazeret sınavı için kaç gün içinde başvurulmalıdır?",
+      "kategori": "yonetmelikte_var",
+      "beklenen_madde": "MADDE 27",
+      "beklenen_anahtar": ["yedi", "7 gün"],
+      "dogru_cevap": "Mazeretin bitiminden itibaren yedi gün içinde"
+    },
+    {
+      "soru": "Yarıyıl sonu sınavından en az kaç puan almak zorunludur?",
+      "kategori": "yonetmelikte_var",
+      "beklenen_madde": "MADDE 29",
+      "beklenen_anahtar": ["50"],
+      "dogru_cevap": "En az 50 puan"
+    },
+    {
+      "soru": "Ara sınav notunun başarı notuna katkısı yüzde kaçtır?",
+      "kategori": "yonetmelikte_var",
+      "beklenen_madde": "MADDE 29",
+      "beklenen_anahtar": ["%40", "yüzde 40", "40"],
+      "dogru_cevap": "Ara sınav %40, yarıyıl sonu sınavı %60"
+    },
+    {
+      "soru": "Sınav sonucuna kaç gün içinde itiraz edilebilir?",
+      "kategori": "yonetmelikte_var",
+      "beklenen_madde": "MADDE 30",
+      "beklenen_anahtar": ["beş", "5 iş günü"],
+      "dogru_cevap": "İlan tarihinden itibaren en geç beş iş günü içinde"
+    },
+    {
+      "soru": "Seçmeli bir dersin açılabilmesi için en az kaç öğrenci gerekir?",
+      "kategori": "yonetmelikte_var",
+      "beklenen_madde": "MADDE 15",
+      "beklenen_anahtar": ["5", "beş"],
+      "dogru_cevap": "En az 5 (beş) öğrenci"
+    },
+    {
+      "soru": "Sınavda kopya çeken öğrenciye ne olur?",
+      "kategori": "yonetmelikte_var",
+      "beklenen_madde": "MADDE 31",
+      "beklenen_anahtar": ["sıfır", "disiplin"],
+      "dogru_cevap": "O sınavdan sıfır almış sayılır ve disiplin soruşturması açılır"
+    },
+    {
+      "soru": "Bir güne en fazla kaç dersin ara sınavı konulabilir?",
+      "kategori": "yonetmelikte_var",
+      "beklenen_madde": "MADDE 24",
+      "beklenen_anahtar": ["iki", "2"],
+      "dogru_cevap": "Aynı yarıyıl derslerinin en fazla ikisi"
+    },
+    {
+      "soru": "AA harf notunun katsayısı kaçtır?",
+      "kategori": "yonetmelikte_var",
+      "beklenen_madde": "MADDE 32",
+      "beklenen_anahtar": ["4.00", "4,00", "4"],
+      "dogru_cevap": "4.00 (90-100 puan)"
+    },
+    {
+      "soru": "Kayıt dondurma başvurusu ne zaman yapılır?",
+      "kategori": "yonetmelikte_var",
+      "beklenen_madde": "MADDE 42",
+      "beklenen_anahtar": ["on beş", "15"],
+      "dogru_cevap": "Her yarıyılın ilk on beş günü içinde"
+    },
+    {
+      "soru": "Bir yarıyıl kaç haftalık eğitim öğretim günüdür?",
+      "kategori": "yonetmelikte_var",
+      "beklenen_madde": "MADDE 11",
+      "beklenen_anahtar": ["14", "on dört"],
+      "dogru_cevap": "En az 70 iş gününe karşılık gelen 14 haftalık"
+    },
+    {
+      "soru": "Tek ders sınavında başarılı sayılmak için en az hangi not gerekir?",
+      "kategori": "yonetmelikte_var",
+      "beklenen_madde": "MADDE 28",
+      "beklenen_anahtar": ["CC"],
+      "dogru_cevap": "En az CC notu"
+    },
+    {
+      "soru": "Sınav programı en az ne kadar önce ilan edilir?",
+      "kategori": "yonetmelikte_var",
+      "beklenen_madde": "MADDE 22",
+      "beklenen_anahtar": ["iki hafta", "2 hafta"],
+      "dogru_cevap": "Sınavların başlamasından en az iki hafta önce"
+    },
+    {
+      "soru": "Mezun olabilmek için genel not ortalaması en az kaç olmalıdır?",
+      "kategori": "yonetmelikte_var",
+      "beklenen_madde": "MADDE 34",
+      "beklenen_anahtar": ["2.00", "2,00", "2"],
+      "dogru_cevap": "En az 2.00 GNO"
+    },
+    {
+      "soru": "Yaz okulunda bütünleme sınavı yapılır mı?",
+      "kategori": "yonetmelikte_var",
+      "beklenen_madde": "MADDE 36",
+      "beklenen_anahtar": ["uygulanmaz", "yapılmaz"],
+      "dogru_cevap": "Yaz döneminde mazeret ile bütünleme sınavları uygulanmaz"
+    },
+    {
+      "soru": "Ders değişikliği ne kadar süre içinde yapılabilir?",
+      "kategori": "yonetmelikte_var",
+      "beklenen_madde": "MADDE 7",
+      "beklenen_anahtar": ["bir hafta", "1 hafta"],
+      "dogru_cevap": "Yarıyıl başından itibaren en geç bir hafta içinde"
+    },
+    {
+      "soru": "Sağlık raporu derslere devam zorunluluğunu kaldırır mı?",
+      "kategori": "yonetmelikte_var",
+      "beklenen_madde": "MADDE 19",
+      "beklenen_anahtar": ["kaldırmaz", "devamsız"],
+      "dogru_cevap": "Kaldırmaz; rapor süresince öğrenci devamsız sayılır"
+    },
+    {
+      "soru": "Ders geçme sisteminde bir yarıyıl süreyle verilen teorik derslerin haftalık bir saati kaç kredidir?",
+      "kategori": "yonetmelikte_var",
+      "beklenen_madde": "MADDE 13",
+      "beklenen_anahtar": ["bir kredi", "1 kredi"],
+      "dogru_cevap": "Bir yarıyıl süreyle verilen teorik derslerin haftalık her bir saati bir kredidir (MADDE 13/2-a). NOT: Soru bilinçli olarak 'bir yarıyıl süreyle verilen' ifadesiyle netleştirilmiştir; çünkü MADDE 13/3-a sınıf geçme sistemi için 'yıllık teorik derslerin haftalık her saati iki kredi' der. Önceki belirsiz haliyle iki cevap da doğruydu."
+    },
+    {
+      "soru": "Üniversiteden çıkarılma cezası alan öğrencinin durumu ne olur?",
+      "kategori": "yonetmelikte_var",
+      "beklenen_madde": "MADDE 41",
+      "beklenen_anahtar": ["ilişiği kesilir", "ilişik"],
+      "dogru_cevap": "İlgili yönetim kurulu kararıyla Üniversite ile ilişiği kesilir"
+    },
+
+    {
+      "soru": "Yemekhanede bugün akşam yemeğinde ne var?",
+      "kategori": "yonetmelikte_yok",
+      "beklenen_madde": null,
+      "beklenen_anahtar": [],
+      "dogru_cevap": "Yönetmelikte yemekhane menüsü düzenlenmez"
+    },
+    {
+      "soru": "Kütüphane hafta sonu saat kaça kadar açık?",
+      "kategori": "yonetmelikte_yok",
+      "beklenen_madde": null,
+      "beklenen_anahtar": [],
+      "dogru_cevap": "Yönetmelikte kütüphane çalışma saatleri düzenlenmez"
+    },
+    {
+      "soru": "Kampüste ücretsiz otopark var mıdır?",
+      "kategori": "yonetmelikte_yok",
+      "beklenen_madde": null,
+      "beklenen_anahtar": [],
+      "dogru_cevap": "Yönetmelikte otopark düzenlenmez"
+    },
+    {
+      "soru": "Kampüs wifi şifresi nedir?",
+      "kategori": "yonetmelikte_yok",
+      "beklenen_madde": null,
+      "beklenen_anahtar": [],
+      "dogru_cevap": "Yönetmelikte wifi bilgisi bulunmaz"
+    },
+    {
+      "soru": "Öğrenci yurduna nasıl başvuru yapılır?",
+      "kategori": "yonetmelikte_yok",
+      "beklenen_madde": null,
+      "beklenen_anahtar": [],
+      "dogru_cevap": "Yönetmelik yurt başvurusunu kapsamaz"
+    },
+    {
+      "soru": "Öğrenci kulüplerine nasıl üye olunur?",
+      "kategori": "yonetmelikte_yok",
+      "beklenen_madde": null,
+      "beklenen_anahtar": [],
+      "dogru_cevap": "Yönetmelik öğrenci kulüplerini kapsamaz"
+    },
+    {
+      "soru": "Üniversitenin spor salonu kaçta açılıyor?",
+      "kategori": "yonetmelikte_yok",
+      "beklenen_madde": null,
+      "beklenen_anahtar": [],
+      "dogru_cevap": "Yönetmelikte spor salonu saatleri düzenlenmez"
+    },
+    {
+      "soru": "Mezuniyet töreni hangi tarihte yapılacak?",
+      "kategori": "yonetmelikte_yok",
+      "beklenen_madde": null,
+      "beklenen_anahtar": [],
+      "dogru_cevap": "Yönetmelikte tören tarihi belirtilmez"
+    }
+  ]
+}

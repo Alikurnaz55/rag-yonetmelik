@@ -1,0 +1,56 @@
+# ============================================================
+# .gitignore — RAG Yönetmelik Projesi
+# ============================================================
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+*.spec
+
+# Sanal Ortam
+.venv/
+venv/
+env/
+.env
+
+# Çevre Değişkenleri (gizli kalmalı!)
+.env
+# NOT: .env.example paylaşılabilir, .env ASLA!
+
+# Vektör Veritabanı (büyük dosyalar)
+data/chroma_db/
+
+# HuggingFace Model Cache (çok büyük, yeniden indirilir)
+.cache/
+~/.cache/huggingface/
+
+# PDF Dosyaları (isteğe bağlı; repo'ya eklemek istemeyebilirsin)
+# data/pdfs/*.pdf
+
+# Log Dosyaları
+logs/
+*.log
+
+# IDE / Editor
+.vscode/settings.json
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Kişisel / GitHub'a gitmeyecek dosyalar
+*.docx
+_to_delete/
+node_modules/
+arayuz/yeniproje/

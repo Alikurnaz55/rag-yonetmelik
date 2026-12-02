@@ -1,0 +1,47 @@
+# ============================================================
+# RAG Tabanlı Akıllı Yönetmelik Soru-Cevap Sistemi
+# Bağımlılık Listesi (requirements.txt)
+# Python 3.11 (conda env: rag-yonetmelik)
+# ============================================================
+# NOT (güncelleme): langchain-chroma artık 1.x sürümünde chromadb>=1.0.20
+# gerektiriyor (eski not olan "chromadb 0.6.x ile uyumlu" artık geçerli
+# değil — pypi'de langchain-chroma 1.0.0/1.1.0 alt bağımlılığı değişti).
+# persist_directory hâlâ destekleniyor, .persist() ÇAĞIRILMAMALI — otomatik.
+# ============================================================
+
+# --- Temel Web Framework ---
+fastapi>=0.110.0
+uvicorn[standard]>=0.27.0
+
+# --- LangChain Ekosistemi ---
+langchain>=0.3.0
+langchain-community>=0.3.0
+langchain-huggingface>=0.1.0
+# EnsembleRetriever (hibrit arama) LangChain 1.x'te bu pakete taşındı
+langchain-classic>=1.0.7
+# Ollama arka ucu (4 bit sıkıştırılmış yerel model) için
+langchain-ollama>=0.2.0
+
+# --- Vektör Veritabanı ---
+chromadb>=1.0.20
+langchain-chroma>=1.0.0
+
+# --- PDF İşleme ---
+pypdf>=4.0.0
+
+# --- Hibrit Arama (BM25 anahtar kelime retriever) ---
+rank_bm25>=0.2.2
+
+# --- HuggingFace (Embedding + LLM) ---
+sentence-transformers>=2.7.0
+transformers>=4.40.0
+torch>=2.1.0
+accelerate>=0.27.0
+
+# --- Yardımcı Kütüphaneler ---
+python-multipart>=0.0.9
+pydantic>=2.5.0
+pydantic-settings>=2.2.0
+python-dotenv>=1.0.0
+loguru>=0.7.0
+tqdm>=4.66.0
